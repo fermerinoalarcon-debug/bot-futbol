@@ -1,10 +1,6 @@
 {
  "resumen_enviado": "2026-12-13",
  "partidos": {
-  "chi.copa_chi:401936514": {
-   "fecha": "2026-12-03",
-   "fin": true
-  },
   "chi.1:401850709": {
    "fecha": "2026-12-05",
    "fin": true
@@ -46,7 +42,8 @@
    "fin": true
   },
   "chi.copa_chi:401940759": {
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "fin": true
   }
  }
 }
